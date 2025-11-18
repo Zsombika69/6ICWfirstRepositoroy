@@ -1,0 +1,23 @@
+body {
+    margin: 10px 150px 50px 150px;
+    background-color: #f4c951;
+}
+
+h1 {
+    color: red;
+}
+
+span {
+    color: red;
+    font-style: italic;
+    font-weight: bold;
+}
+
+div {
+    padding: 5px 10px 15px 20px;
+    margin-bottom: 20px;
+    background-color: rgba(255, 179, 39, 0.387);
+    border: 1px solid darkred;
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
